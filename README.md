@@ -1119,4 +1119,5 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - **[Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools)** – General AI tools for various applications.
 - **[Awesome AI Agents](https://github.com/aylar-ghezelbash/awesome-ai-agents)** – AI agents for automation and development.
 - **[Altern](https://altern.ai)** – AI tool discovery platform.
+- [9RouterX](https://github.com/yanstd888/9routerx) — Single-binary self-hosted Go LLM gateway and token saver (MIT license, [docs](https://9routerx.yanstd.dev)) with an embedded web dashboard, OpenAI/Anthropic/Gemini protocol translation, 416 provider entries, per-key budgets, and automatic failover for Claude Code, Cursor, Cline, and Codex.
 - **[DevTools Directory](https://devtools.directory)** – Directory of trending dev tools.
